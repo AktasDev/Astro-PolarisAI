@@ -1,5 +1,3 @@
-# Astro-PolarisAI
-From-scratch 104M Turkish Transformer LLM (RoPE, SwiGLU, RMSNorm) optimized for consumer 8GB GPUs.
 # 🌌 Astronomy (Polaris v3) — 104M Turkish LLM From Scratch
 
 **Astronomy (Polaris v3)** is a modern, decoder-only Transformer language model built and pre-trained entirely from scratch in Turkish. Developed by a 17-year-old independent developer, this project demonstrates how to train a 103.4M-parameter LLM on consumer hardware (**Intel Arc A750 8GB VRAM** & **16GB System RAM**) without cloud server clusters.
